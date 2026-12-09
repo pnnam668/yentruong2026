@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yên Trường 2026 – Tin bài</title>
+<meta name="claude:search" content="Trang tổng hợp đường dẫn tin bài báo điện tử, video và mạng xã hội về Yên Trường 2026, kỷ niệm 65 năm Bác Hồ về thăm Hợp tác xã Yên Trường. Người xem bấm vào từng mục để mở bài viết. Giao diện như một bản tin kỷ niệm nền đỏ cờ, chữ trắng và vàng, danh sách liên kết gọn gàng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: trang trọng, ấm, như bản tin kỷ niệm của cơ quan báo chí tỉnh
+   IDEA: tờ "danh mục tác phẩm" gấp đôi — dải đỏ cờ phía trên, danh sách bài phía dưới
+   PICTURE: dải đỏ với ngôi sao vàng lớn và số 65 làm hình nền
+   COLOUR and TYPE: đỏ cờ #b3121b, vàng #f5c242, giấy trắng; Be Vietnam Pro
+   LAYOUT: một cột, nhóm Báo điện tử rồi Video & mạng xã hội */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f3,#160d0d);--card:light-dark(#fff,#221414);--ink:light-dark(#1d1313,#f4ece6);--mute:light-dark(#6e5f5a,#b9a7a0);--red:#b3121b;--gold:#f5c242;--line:light-dark(#ecdfd6,#3a2424)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;background:var(--red);color:#fff;padding:clamp(32px,6vw,72px) max(5vw,18px) clamp(40px,6vw,80px);overflow:hidden}
+.hero svg{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:min(52vw,420px);height:auto;opacity:.9}
+.hero .in{position:relative;max-width:760px}
+.org{font-size:14px;font-weight:600;color:var(--gold);margin:0 0 14px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;text-wrap:balance;max-width:14ch}
+.lead{max-width:52ch;margin:0;color:#fde9e6}
+.count{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
+.count b{display:block;font-size:34px;line-height:1;color:var(--gold)}
+.count span{font-size:14px;color:#fde9e6}
+@media(max-width:600px){.hero svg{opacity:.25;right:-80px}}
+</style>
+<header class="hero">
+<svg viewBox="0 0 200 200" aria-hidden="true"><polygon points="100,10 123,78 195,78 137,120 159,190 100,148 41,190 63,120 5,78 77,78" fill="#f5c242"/><polygon points="100,10 123,78 100,78" fill="#ffd970"/><polygon points="100,148 159,190 137,120" fill="#d9a62a"/></svg>
+<div class="in">
+<p class="org">Báo và Phát thanh, Truyền hình Thanh Hóa</p>
+<h1>Yên Trường 2026</h1>
+<p class="lead">Tin bài, e-magazine, video và clip mạng xã hội kỷ niệm 65 năm Bác Hồ về thăm Hợp tác xã Yên Trường.</p>
+<div class="count"><div><b id="nBao">0</b><span>bài báo điện tử</span></div><div><b id="nMxh">0</b><span>video, mạng xã hội</span></div></div>
+</div>
+</header>
+
+<style>
+main{max-width:860px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 56px}
+h2{font-size:22px;margin:28px 0 12px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+li a{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;min-height:64px;transition:border-color .15s,transform .15s}
+li a:hover,li a:focus-visible{border-color:var(--red);transform:translateY(-1px);outline:none}
+.ic{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:var(--red)}
+.t{font-weight:600;line-height:1.35}
+.s{font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+footer{max-width:860px;margin:0 auto;padding:0 max(5vw,16px) 40px;font-size:13px;color:var(--mute)}
+</style>
+<main>
+<h2>Báo điện tử</h2>
+<ol id="bao"></ol>
+<h2>Video và mạng xã hội</h2>
+<ol id="mxh"></ol>
+</main>
+<footer>Tổng hợp từ nhóm Zalo “Yên Trường 2026”, cập nhật ngày 09/12/2026.</footer>
+
+<script>
+{
+const bao=[
+["[E-Magazine] Yên Trường Bác thăm – Thanh Hóa Bác mong","https://baothanhhoa.vn/e-magazine-yen-truong-bac-tham-thanh-hoa-bac-mong-312060.htm"],
+["Từ hợp tác xã điển hình đến “cánh đồng công nghệ số”","https://baothanhhoa.vn/tu-hop-tac-xa-dien-hinh-den-canh-dong-cong-nghe-so-312037.htm"],
+["Một lần gặp Bác, một đời khắc ghi","https://baothanhhoa.vn/shorts/mot-lan-gap-bac-mot-doi-khac-ghi-30771.htm"],
+["Ngày ấy, Bác về thăm Yên Trường (video)","https://baothanhhoa.vn/video/ngay-ay-bac-ve-tham-yen-truong-311901.htm"],
+["Yên Trường: Nơi lưu dấu Bác Hồ về thăm","https://baothanhhoa.vn/yen-truong-noi-luu-dau-bac-ho-ve-tham-311869.htm"],
+["Yên Trường viết tiếp bản hùng ca trên vùng quê mới","https://baothanhhoa.vn/yen-truong-viet-tiep-ban-hung-ca-tren-vung-que-moi-311848.htm"],
+["Thăm, tặng quà nhân chứng lịch sử nhân dịp kỷ niệm 65 năm ngày Bác Hồ về thăm HTX Yên Trường","https://baothanhhoa.vn/tham-tang-qua-nhan-chung-lich-su-nhan-dip-ky-niem-65-nam-ngay-bac-ho-ve-tham-htx-yen-truong-311811.htm"],
+["65 năm – Từ lá cờ Đại Phong đến cánh đồng công nghệ số Yên Trường","https://baothanhhoa.vn/65-nam-tu-la-co-dai-phong-den-canh-dong-cong-nghe-so-yen-truong-311777.htm"],
+["Tổ chức Cuộc thi báo tường, báo ảnh với chủ đề “Yên Trường khắc ghi lời Bác dạy”","https://baothanhhoa.vn/to-chuc-cuoc-thi-bao-tuong-bao-anh-voi-chu-de-yen-truong-khac-ghi-loi-bac-day-311658.htm"],
+["Hội diễn văn nghệ chào mừng kỷ niệm 65 năm Bác Hồ về thăm HTX Yên Trường","https://baothanhhoa.vn/hoi-dien-van-nghe-chao-mung-ky-niem-65-nam-bac-ho-ve-tham-htx-yen-truong-311648.htm"],
+["Yên Trường: 65 năm làm theo lời dạy của Bác","https://baothanhhoa.vn/yen-truong-65-nam-lam-theo-loi-day-cua-bac-311633.htm"],
+["Đổi mới tổ chức các hoạt động kỷ niệm 65 năm Bác Hồ về thăm Hợp tác xã Yên Trường","https://baothanhhoa.vn/doi-moi-to-chuc-cac-hoat-dong-ky-niem-65-nam-bac-ho-ve-tham-hop-tac-xa-yen-truong-311588.htm"]
+];
+const mxh=[
+["Yên Trường rộn ràng trước ngày hội lớn","https://youtu.be/84hYn7IcvX4","YT"],
+["Video trên Facebook","https://www.facebook.com/share/v/18phLinay2/","FB"],
+["Thước phim của Báo và Phát thanh, Truyền hình Thanh Hóa","https://www.facebook.com/reel/3398290877226866","FB"],
+["TikTok Truyền hình Thanh Hóa – clip 1","https://www.tiktok.com/@truyenhinhthanhhoa.ttv/video/7717119729411853620","TT"],
+["TikTok Truyền hình Thanh Hóa – clip 2","https://www.tiktok.com/@truyenhinhthanhhoa.ttv/video/7717121380965174546","TT"]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const host=u=>new URL(u).hostname.replace('www.','');
+const row=(t,u,ic)=>`<li><a href="${esc(u)}" target="_blank" rel="noopener"><span class="ic">${esc(ic)}</span><span><span class="t">${esc(t)}</span><br><span class="s">${esc(host(u))}</span></span></a></li>`;
+document.getElementById('bao').innerHTML=bao.map(([t,u])=>row(t,u,'BTH')).join('');
+document.getElementById('mxh').innerHTML=mxh.map(([t,u,i])=>row(t,u,i)).join('');
+document.getElementById('nBao').textContent=bao.length;
+document.getElementById('nMxh').textContent=mxh.length;
+}
+</script>
+</body>
+</html>
